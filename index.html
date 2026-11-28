@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roly Anibal Quellca Hancco | Frontend Developer (ruraren)</title>
+  <meta name="description" content="Portafolio y perfil de Roly Anibal Quellca Hancco (ruraren), Frontend Developer especializado en HTML y CSS.">
+  <meta name="author" content="Roly Anibal Quellca Hancco">
+  <style>
+    :root {
+      --bg-color: #0d1117;
+      --card-bg: #161b22;
+      --border-color: #30363d;
+      --text-primary: #e6edf3;
+      --text-secondary: #8b949e;
+      --accent: #58a6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      padding: 2.5rem 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 780px;
+      background-color: var(--bg-color);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 1.75rem 2rem;
+    }
+
+    .header-path {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.25rem;
+      font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace;
+    }
+
+    .header-path span {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+      margin-bottom: 1.25rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+    }
+
+    strong {
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border-color);
+      margin-top: 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin-bottom: 1.5rem;
+    }
+
+    table {
+      width: 100%;
+      max-width: 580px;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--border-color);
+    }
+
+    th {
+      background-color: var(--card-bg);
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background-color: rgba(22, 27, 34, 0.5);
+    }
+
+    .footer-links {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .btn-github {
+      display: inline-block;
+      background-color: var(--card-bg);
+      color: var(--accent);
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-weight: 500;
+      transition: border-color 0.2s, background-color 0.2s;
+    }
+
+    .btn-github:hover {
+      border-color: var(--accent);
+      background-color: #1f242c;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="header-path">ruraren / <span>README.md</span></div>
+
+    <h1>Bienvenidos</h1>
+
+    <p>Mi nombre es <strong>Roly Anibal Quellca Hancco</strong> (frontend dev)</p>
+    <p><strong>Nivel de experiencia:</strong> Sé reiniciar el router y culpar al caché</p>
+    <p><strong>Stack:</strong> HTML y CSS</p>
+
+    <h2>Historial de Salarios tech</h2>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Año</th>
+            <th>Rol</th>
+            <th>Duración</th>
+            <th>Salario Mensual</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>2024</strong></td>
+            <td>maquetador web</td>
+            <td>7 meses</td>
+            <td>S/ 1,080 / mes</td>
+          </tr>
+          <tr>
+            <td><strong>2025</strong></td>
+            <td>Frontend Developer</td>
+            <td>4 meses</td>
+            <td>S/ 1,150 / mes</td>
+          </tr>
+          <tr>
+            <td><strong>2026</strong></td>
+            <td>Frontend Developer</td>
+            <td>6 meses</td>
+            <td>S/ 800 / mes</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="footer-links">
+      <a class="btn-github" href="https://github.com" target="_blank" rel="me noopener noreferrer">
+        Ver perfil en GitHub (@ruraren)
+      </a>
+    </div>
+  </main>
+</body>
+</html>
